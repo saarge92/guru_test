@@ -46,9 +46,8 @@ $postTag = '<a href="" title=""> </a>
 <strike> </strike>
 <strong> </strong>
 ';
-
-echo (validatePost($postTag) === true ? "true" : "false") . "\n" . PHP_EOL;
-
 $wrongPost = '<a><p>Привет Мир </a>';
 
-echo (validatePost($wrongPost) === true ? "true" : "false") . "\n" . PHP_EOL;
+var_dump(validatePost($postTag));
+
+var_dump(validatePost($wrongPost));
